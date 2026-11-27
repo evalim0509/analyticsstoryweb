@@ -7,7 +7,7 @@ is broken today, who else is in the market, and how to answer prospects.
 what we know about Gist (a fix, a new weakness, a competitor, a decision) updates
 it in the same change. See "How this file is maintained" at the end.
 
-Last updated: 2026-11-18, against `main` at commit 511d4a4.
+Last updated: 2026-11-27, against `main` at commit 511d4a4.
 
 > **This repository is public.** Anyone can read this file, including the weaknesses
 > below. Make the repository private, or move this file out of it, before sharing
@@ -24,6 +24,10 @@ worked out, not written by AI, and your file never leaves your laptop.**
 - **Buyer (working hypothesis):** finance or operations manager at a 20–200-person
   company with no BI team, using AutoCount, SQL Account, Xero or QuickBooks.
 - **Reader:** the owner, CEO or management team who receives the briefing.
+- **Direction (2026-11-27, owner):** leadership already knows the direction of
+  the business, so the headline value moves to **weekly run rate** and
+  **findings hidden under the totals**, still with no LLM. The six story cards
+  become supporting detail. Planned, not built (R110–R113 in `SECOND_BRAIN.md`).
 - **The gap Gist fills:** management-reporting tools for accounting data are
   cloud-connected and increasingly AI-written. Private, in-browser tools exist,
   but they are built for analysts. Nobody combines the three: **no upload, no AI
@@ -95,6 +99,21 @@ Still open: bugs B1–B5 (section 5).
 - **Sharing:** exports carry no confidentiality marking or "prepared by".
 - **Quality thresholds:** when should Gist refuse to tell a story?
 - **Personal data:** customer names flow into exports (PDPA).
+
+### Session 4 (2026-11-27): strategic direction
+- Owner: leadership doesn't need another basic story; they need **weekly run
+  rate** and **what's hidden**, without an LLM.
+- Proposed answer: a weekly pulse (pace against target, projected landing with a
+  range, weekly rate needed) plus up to 3 ranked hidden findings from fixed checks
+  (customers gone quiet, offsetting movements, price vs quantity, mix shift, slow
+  declines, unusual weeks, new-vs-existing, concentration, margin slip, data gaps).
+  Each finding has a materiality threshold, a noise threshold from that segment's
+  own history, and evidence rows.
+- The business's own context (targets, holidays, known events, "already known")
+  is what an LLM would guess; in Gist the team writes it down and the checks use
+  it deterministically.
+- Pitch shift: from "monthly briefing writer" towards "weekly early warning for
+  owners". Monthly accounting tools (Fathom, Syft) don't cover weekly operating pace.
 
 ### Concept-phase decisions to make (not code)
 Buyer and reader; delivery model (hosted static site vs desktop app vs private

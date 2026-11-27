@@ -12,7 +12,7 @@ How it is used:
 - **The app reads the "Business words" table** below when it starts, so the
   chatbot understands the business's own vocabulary.
 
-Last updated: 2026-11-19
+Last updated: 2026-11-27
 
 ## Purpose
 
@@ -370,11 +370,28 @@ Recorded from the project owner. Newest entries at the bottom of each group.
   competitor updates it in the same change (key points, strengths, weaknesses,
   known bugs, market landscape, data-prep comparison).
 
+### Weekly pulse direction (2026-11-27)
+
+- R110. Leadership already knows the direction of the business from their own
+  figures. A basic What/Who/When story is not enough on its own: Gist's main
+  value is **weekly run rate** and **uncovering what is hidden** (things that
+  totals and the usual reports do not show). The six story cards stay, as
+  supporting detail.
+- R111. Weekly run rate is a headline figure.
+- R112. Gist surfaces findings leadership would not already know, not a restatement
+  of the direction they can already see.
+- R113. Still no LLM anywhere, because it could make things up. Run rate and
+  hidden findings come only from fixed calculations and fixed sentence templates,
+  each with "How I got this".
+
 ## Business knowledge
 
 - Main uses are **sales and customers** (revenue, orders, customers, products,
   regions, targets) and **finance** (costs, budgets against actuals, margins).
 - Readers are upper management who want a quick read and a decision, not analysis.
+- Leadership already knows directionally what the data says (2026-11-27). What
+  they lack is pace (weekly run rate against where they need to be) and early
+  sight of what is hidden under the totals.
 - For cost-like numbers (cost, expense, spend) a rise is the concern; for
   sales-like numbers a fall is the concern. The story's suggested steps follow this.
 - The business year does not have one fixed start month for every reader, so the
@@ -434,6 +451,20 @@ that matter, who uses the output.
 - Are there fixed business definitions (for example what counts as an active
   customer) that the chatbot should apply automatically? Fiscal year start and
   currency are answered (R43, R44).
+- Weekly run rate (R111), to be defined by the owner: week start (Monday?);
+  trailing average over how many weeks; selling days and which public holidays
+  (national and state; moving holidays such as Hari Raya and Chinese New Year);
+  run rate compared with what (target pace, same week last year aligned by
+  holiday, last 4 weeks); fiscal calendar (calendar months or 4-4-5).
+- Hidden findings (R112): how many per week (proposal: at most 3), the smallest
+  amount worth flagging (in RM and as a share of the total), and whether
+  leadership can mark a finding as "already known" so it is not repeated.
+- Where each business's own knowledge lives (targets, known events, definitions,
+  "already known" notes). Proposal: in the app, per company, kept on the user's
+  computer and saved with the catalogue. This file is the product's second
+  brain, not a customer's.
+- How much history a weekly export must cover (proposal: at least 15 months, so
+  each week can be compared with the same week last year).
 
 ## Ideas not yet built
 
@@ -442,11 +473,22 @@ that matter, who uses the output.
 - Joining on two fields at once.
 - Scanned PDFs (text recognition).
 - Refuse mixed-currency totals in Ask and Tables & charts too (the story already does).
+- Weekly pulse page (proposal for R110–R112): run rate this week, pace against
+  target, projected month and quarter landing with a range, weekly rate needed
+  to hit target; then up to 3 hidden findings ranked by amount; then a watch list.
+- Hidden-finding checks (proposal), each with a fixed threshold and template:
+  customers gone quiet against their own ordering rhythm; flat totals hiding big
+  offsetting rises and falls; price up while quantity falls; mix shift moving the
+  average; slow declines no single week shows; a segment outside its normal
+  weekly range; growth only from new customers while existing ones shrink;
+  rising reliance on the top few customers; margin slipping while sales grow;
+  gaps in the data itself (a branch with no sales for a week).
 
 ## Change log
 
 | Date | Change |
 |---|---|
+| 2026-11-27 | Recorded the weekly pulse direction (R110–R113): weekly run rate and hidden findings as the main value, no LLM. Added open questions (run-rate definition, findings limits, where each business's knowledge lives, history length) and the proposed pulse page and checks under Ideas. No app changes. |
 | 2026-11-18 | `PITCH_NOTES.md`: added the GitHub Gist name clash and github.io hosting as weaknesses, plus name, domain and deployment items on the pre-pitch checklist. No app changes. |
 | 2026-11-17 | `PITCH_NOTES.md` expanded: key points from the three reviews, market landscape (Fathom, Syft, Reach, Power BI, Tableau Pulse, Zoho Zia, Julius, Arria, Datasette Lite, Evidence, RATH, LIDA), data-prep methodology comparison (OpenRefine, Easy Data Transform, KNIME, Data Wrangler, Exploratory, Datablist); rule to keep it updated (R109, CLAUDE.md). |
 | 2026-11-17 | Added `PITCH_NOTES.md`: strengths, weaknesses, known bugs B1–B5, competitor comparison, objection answers, demo script, claims to avoid and a pre-pitch checklist. No app changes. |
